@@ -7,6 +7,7 @@ Hi, I'm Srushti Kothiya, an aspiring technical content writer focused on Python 
 | # | Title | Type | Link |
 |---|-------|------|------|
 | 1 | How to Create and Use a Python Virtual Environment on Windows | Tutorial | [Read on Hashnode](https://srushtikothiya.hashnode.dev/how-to-create-and-use-a-python-virtual-environment-windows) |
+| 2 | What Is an API? A Beginner's Guide with a Python Example | Concept explainer | [Read on Hashnode](https://srushtikothiya.hashnode.dev/what-is-an-api-a-beginner-s-guide-with-a-python-example) |
 
 ## About
 
